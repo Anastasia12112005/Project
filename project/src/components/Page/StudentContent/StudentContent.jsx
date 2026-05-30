@@ -7,6 +7,7 @@ import scholarship from '../../../images/scholarship.png'
 import vacation from '../../../images/vacation.png'
 import committe from '../../../images/committe.png'
 
+
 import './StudentContent.css';
 
 const StudentContent = () => {

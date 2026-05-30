@@ -1,0 +1,52 @@
+.main {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* По умолчанию: section занимает 70%, aside 30% */
+.main__section {
+    flex: 0 0 70%;
+    max-width: 70%;
+}
+
+.main__aside {
+    flex: 0 0 30%;
+    max-width: 30%;
+}
+
+/* Планшеты */
+@media (max-width: 900px) {
+    .main {
+        gap: 15px;
+        padding: 15px;
+    }
+    
+    .main__section {
+        flex: 0 0 65%;
+        max-width: 65%;
+    }
+    
+    .main__aside {
+        flex: 0 0 35%;
+        max-width: 35%;
+    }
+}
+
+/* Телефоны - aside падает под section */
+@media (max-width: 600px) {
+    .main {
+        flex-direction: column;
+        gap: 20px;
+        padding: 12px;
+    }
+    
+    .main__section,
+    .main__aside {
+        flex: 1 1 auto;
+        max-width: 100%;
+        width: 100%;
+    }
+}

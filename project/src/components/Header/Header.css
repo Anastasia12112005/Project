@@ -43,3 +43,40 @@
     font-weight: bold;
     border-bottom: none;
 }
+@media (max-width: 900px) {
+    .header {
+        padding: 16px 20px;
+    }
+
+    .header__nav-link-item {
+        font-size: 14px;
+        padding: 8px 2px;
+    }
+}
+
+@media (max-width: 600px) {
+    .header {
+        padding: 12px 10px;
+    }
+
+    .header__nav-list {
+        grid-template-columns: repeat(4, 1fr); 
+    }
+
+    .header__nav-link-item {
+        font-size: 11px;
+        padding: 8px 0;
+        letter-spacing: -0.3px; 
+    }
+}
+
+@media (max-width: 400px) {
+     .header {
+        padding: 10px 5px;
+    }
+
+    .header__nav-link-item {
+        font-size: 9px;
+        padding: 6px 0;
+    }
+}

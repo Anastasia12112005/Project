@@ -7,4 +7,25 @@
     grid-template-columns: 200px 1fr 200px ;
     
 }
+@media (max-width: 900px) {
+    .main__content{
+    display: grid;
+    grid-template-columns: 100px 1fr 100px ;
+    
+}
+}
+@media (max-width: 600px) {
+    .main__content{
+    display: grid;
+    grid-template-columns: 75px 1fr 75px ;
+    
+}
+}
+@media (max-width: 400px) {
+    .main__content{
+    display: grid;
+    grid-template-columns: 50px 1fr 50px ;
+    
+}
+}
 

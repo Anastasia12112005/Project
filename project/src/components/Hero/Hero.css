@@ -12,13 +12,7 @@
 }
 
 .hero__image2{
-    width: 80px;
-    height: auto;
-    display: grid;
-    position:absolute;
-    top: 166%;
-    left: 50%;
-
+    width: 100px;
 }
 
 .hero__content {
@@ -30,7 +24,6 @@
     width: 50%;
     text-transform:uppercase;
     font-family:Georgia, 'Times New Roman', Times, serif;
-    ;
 }
 
 .hero__content1{
@@ -40,12 +33,26 @@
     display: inline-block;
     padding: 1px 15px;
     white-space: nowrap;
-    ;
+}
+.hero__content2 {
+        font-size: 90px;
+        margin: 0px;
+        /*padding: 8px 20px;*/
+    }
+.hero__button {
+    background-color: #da6338;
+    color: #f9f2ec;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    border: none;
+    padding: 17px 30px;
+    font-size: 30px;
+    font-weight: bold;
+    border-radius: 30px;
+    cursor: pointer;
     
-
 }
 
-.hero__button {
+/*.hero__button {
     position: absolute;
     top: 90%;
     left: 1%;
@@ -59,8 +66,13 @@
     border-radius: 30px;
     cursor: pointer;
     margin-top: 195px;
+}*/
+.hero__button__image {
+    display: grid; 
+    grid-template-columns: auto auto; 
+    gap: 10px; 
+    align-items: center;
 }
-
 .hero__button:hover {
     background-color: #c65b34
 }
@@ -69,6 +81,10 @@
     .hero__content1 {
         font-size: 30px;
         padding: 8px 20px;
+    }
+    .hero__content2 {
+        font-size: 45px;
+        /*padding: 8px 20px;*/
     }
     
     .cards-grid {
@@ -90,6 +106,12 @@
         padding: 10px 20px;
         bottom: 20px;
     }
+    .hero__button__image {
+    display: grid; 
+    grid-template-columns: auto auto; 
+    gap: 10px; 
+    align-items: center;
+}
 }
 
 @media (max-width: 600px) {
@@ -98,7 +120,10 @@
         padding: 5px 12px;
         border-radius: 20px;
     }
-    
+    .hero__content2 {
+        font-size: 20px;
+        /*padding: 8px 20px;*/
+    }
     .cards-grid {
         grid-template-columns: 1fr;
         gap: 12px;
@@ -116,16 +141,14 @@
     .hero__button {
         font-size: 14px;
         padding: 8px 16px;
-        bottom: 15px;
-        left: 50%;
-        transform: translateX(-50%);
+        bottom: 20px;
     }
-    
-    .hero__image2 {
-        width: 40px;
-        top: 10px;
-        left: 10px;
-    }
+    .hero__button__image {
+    display: grid; 
+    grid-template-columns: auto auto; 
+    gap: 10px; 
+    align-items: center;
+}
     
     .hero__content {
         top: 5%;
@@ -139,7 +162,10 @@
         font-size: 12px;
         padding: 4px 10px;
     }
-    
+    .hero__content2 {
+        font-size: 16px;
+        /*padding: 8px 20px;*/
+    }
     .card-title h3 {
         font-size: 14px;
     }

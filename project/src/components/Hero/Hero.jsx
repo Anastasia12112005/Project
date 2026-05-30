@@ -9,9 +9,12 @@ const Hero = () => {
             <img src={Image1} alt='студенты' className='hero__image' />
             <div className='hero__content'>
                 <h1 className='hero__content1'>ЮЖНЫЙ ФЕДЕРАЛЬНЫЙ</h1>
-                <h1> УНИВЕРСИТЕТ</h1>
+                <h1 className='hero__content2'> УНИВЕРСИТЕТ</h1>
+            <div className='hero__button__image'>
                 <button className='hero__button'>Присоединиться</button>
                 <img src={Image2} alt='иконка' className='hero__image2' />
+            </div>    
+                
             </div>
             
         </div>

@@ -1,19 +1,27 @@
 import { useState } from 'react';
 import { useNavigate } from 'react-router-dom';  
+import college from '../../../images/college.png'
+import CY from '../../../images/CY.png'
+import educlast from '../../../images/educlast.png'
+import join from '../../../images/join.png'
+import licey from '../../../images/licey.png'
+import olymp from '../../../images/olymp.png'
+import onlineweb from '../../../images/onlineweb.png'
+import widedoors from '../../../images/widedoors.png'
 import './SchoolContent.css';
 
 const SchoolContent = () => {
     const navigate = useNavigate();  
     const [isRegistered, setIsRegistered] = useState(false);
     const cards = [
-        { id: 1, title: "Лицей", image: inquiry },
-        { id: 2, title: "Колледж", image: dorm},
-        { id: 3, title: "Образовательный кластер", image: advice },
-        { id: 4, title: "СУНЦ ЮФО", image: scholarship },
-        { id: 5, title: "Поступление", image: vacation },
-        { id: 6, title: "Online вебинары", image: committe },
-        { id: 7, title: "День открытых дверей", image: committe },
-        { id: 8, title: "Олимпиады", image: committe },
+        { id: 1, title: "Лицей", image: licey },
+        { id: 2, title: "Колледж", image: college},
+        { id: 3, title: "Образовательный кластер", image: educlast },
+        { id: 4, title: "СУНЦ ЮФО", image: CY },
+        { id: 5, title: "Поступление", image: join },
+        { id: 6, title: "Online вебинары", image: onlineweb },
+        { id: 7, title: "День открытых дверей", image: widedoors },
+        { id: 8, title: "Олимпиады", image: olymp },
     ];
 
     const openRegistrationModal = () => {

@@ -7,6 +7,15 @@ import scholarship from '../../../images/scholarship.png'
 import vacation from '../../../images/vacation.png'
 import committe from '../../../images/committe.png'
 
+import college from '../../../images/college.png'
+import CY from '../../../images/CY.png'
+import educlast from '../../../images/educlast.png'
+import join from '../../../images/join.png'
+import licey from '../../../images/licey.png'
+import olymp from '../../../images/olymp.png'
+import onlineweb from '../../../images/onlineweb.png'
+import widedoors from '../../../images/widedoors.png'
+
 import './StudentContent.css';
 
 const StudentContent = () => {
